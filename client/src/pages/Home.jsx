@@ -11,7 +11,7 @@ function Home() {
     const [error, setError] = useState(null);
     const navigate = useNavigate();
 
-    const API_URL = 'http://localhost:5000/api/tasks';
+    const API_URL = '/api/tasks';
 
     useEffect(() => {
         fetchTasks();
